@@ -203,5 +203,7 @@ def main() -> None:
     logging.info("Saved Shopify file: %s", out_path.name)
     logging.info("Conversion complete: %d products, %d total rows.", products.ngroups, len(df_out))
 
+
+
 if __name__ == "__main__":
     main()
